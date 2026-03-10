@@ -1,0 +1,60 @@
+<div class="flex flex-row">
+  <p-card class="flex flex-column m-2">
+    <div class="m-2">
+      <p-button class="m-2" (onClick)="incrementCountA()">Increment A</p-button>
+      <p-button class="m-2" (onClick)="decrementCountA()">Decrement A</p-button>
+
+      <span class="mx-2"
+        >Set A to <p-inputnumber (onInput)="setCountA($event)"></p-inputnumber
+      ></span>
+      <span class="p-2">{{ countA() }}</span>
+    </div>
+    <div class="m-2">
+      <p-button class="m-2" (onClick)="incrementCountB()">Increment B</p-button>
+      <p-button class="m-2" (onClick)="decrementCountB()">Decrement B</p-button>
+
+      <span class="mx-2"
+        >Set B to <p-inputnumber (onInput)="setCountB($event)"></p-inputnumber
+      ></span>
+      <span class="p-2">{{ countB() }}</span>
+    </div>
+    <div class="flex flex-column">
+      <div class="m-2">A: {{ countA() }} B: {{ countB() }}</div>
+      <div class="m-2">Sum: {{ sum() }}</div>
+      <div class="m-2">Product: {{ product() }}</div>
+      <div class="m-2">Division: {{ division() }}</div>
+    </div>
+  </p-card>
+  <p-card class="flex flex-column m-2">
+    <div class="m-2">
+      <p-button class="m-2" (onClick)="incrementCountC()">Increment C</p-button
+      ><p-button class="m-2" (onClick)="decrementCountC()">Decrement C</p-button>
+      <span class="mx-2"
+        >Set C to <p-inputnumber (onInput)="setCountC($event)"></p-inputnumber
+      ></span>
+      <span class="p-2">{{ countC() }}</span>
+    </div>
+    <div class="m-2">
+      <p-button class="m-2" (onClick)="incrementCountD()">Increment D</p-button
+      ><p-button class="m-2" (onClick)="decrementCountD()">Decrement D</p-button>
+      <span class="mx-2"
+        >Set D to <p-inputnumber (onInput)="setCountD($event)"></p-inputnumber
+      ></span>
+      <span class="p-2">{{ countD() }}</span>
+    </div>
+    <div class="flex flex-column">
+      <div class="m-2">C: {{ countC() }} D: {{ countD() }}</div>
+      <div class="m-2">Sum: {{ sum2() }}</div>
+      <div class="m-2">Product: {{ product2() }}</div>
+      <div class="m-2">Division: {{ division2() }}</div>
+    </div>
+  </p-card>
+</div>
+<p-card>Total Sum: {{ this.totalSum() }} </p-card>
+<p-button (onClick)="check()">check</p-button>
+{{ expensive() }}
+{{ expensive() }}
+{{ expensive() }}
+<div class="m-2">Show A: {{ showA() }}</div>
+<div class="m-2">Conditional: {{ conditional() }}</div>
+<p-button (onClick)="showA.set(!showA())">Toggle</p-button>

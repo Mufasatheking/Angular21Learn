@@ -1,0 +1,22 @@
+<p-select
+  [options]="genders"
+  [ngModel]="gender()"
+  (onChange)="changeGender($event)"
+  optionLabel="title"
+  class="w-full md:w-56"
+/>
+<p-select
+  [options]="departments"
+  [ngModel]="department()"
+  (onChange)="changeDepartment($event)"
+  optionLabel="title"
+  class="w-full md:w-56"
+/>
+<p-picklist
+  [source]="people()"
+  [target]="selectedPeople()"
+  (onMoveToTarget)="onMoveToTarget($event)"
+  (onMoveToSource)="onMoveToSource($event)"
+>
+  <ng-template let-item #item> {{ item.name }} - {{ item.department }} </ng-template>
+</p-picklist>
